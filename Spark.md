@@ -9,3 +9,5 @@ There is one big drawback if compared to Hadoop though: Spark can only be progra
 `./bin/spark-shell # Scala shell`
 
 For further notes, please have a look at the [Quick Start Guide](http://spark.apache.org/docs/latest/quick-start.html).
+
+Currently, the deployed version over DISCO is Spark **2.1.0**.
