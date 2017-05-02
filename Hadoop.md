@@ -6,6 +6,8 @@ Hadoop can execute applications written in any programming languages as long as 
 
 After installing the Hadoop framework, its web interface can be accessed over the port 8088: http://&lt;deployment IP&gt;:8088. HDFS, the distributed file system which comes with Hadoop, is accessible over http://&lt;deployment IP&gt;:50070. Over Hadoop / YARN's web UI, you can check the currently executed and finished jobs. Over the HDFS web UI, you can check the status of HDFS and the saved files.
 
+The currently deployed version through DISCO is Hadoop **2.7.1**.
+
 # Start a Hadoop Job
 
 Starting a Hadoop job is very easy: you just have to access the command line on the master node. (any other client with the Hadoop client would be possible too, though you would have to enter the Resource Manager endpoint in the command) With the following command, you can start the Hadoop job:
