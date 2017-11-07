@@ -50,6 +50,6 @@ The image IDs can be retrieved either over [Horizon](https://wiki.openstack.org/
 
 For the flavors, just replace image with flavor: `openstack flavor list`.
 
-`icclab.disco.dependencies.inject` is certainly the most important parameter to set for DISCO. Here, you can define which distributed computing frameworks should be deployed on the new cluster. This is done in the form of a Python dictionary, i.e. with curly braces: `icclab.disco.dependencies.inject="{\"hadoop\",\"spark\"}"`
+`icclab.disco.dependencies.inject` is certainly the most important parameter to set for DISCO. Here, you can define which distributed computing frameworks should be deployed on the new cluster. This is done in the form of a Python dictionary, i.e. with curly braces: `icclab.disco.dependencies.inject="{\"hadoop\":\"\",\"spark\":\"\"}"`
 
 The component names are those set in the component "repository". Dependency handling is automated within DISCO - if a component requires another component to be installed, DISCO will automatically take care of that.
